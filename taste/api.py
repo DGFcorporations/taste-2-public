@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-2 API — the contract surface over UDS/Granian/FastAPI.
 
 Every endpoint maps 1:1 to CONTRACT.md §3. create_app() is the conformance

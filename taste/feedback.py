@@ -1,3 +1,4 @@
+# Seat: pax
 """Owner feedback — one write path for HTTP and MCP.
 
 A decision record is written only when the rationale has content. The

@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-2 MCP server — the fleet interface.
 
 The four contract tools call the same functions as their HTTP routes and

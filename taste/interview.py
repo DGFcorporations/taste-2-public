@@ -1,3 +1,4 @@
+# Seat: pax
 """interview — E4 permutation: lazy interview.
 
 Interview ONLY fires when coverage gaps exist AND (confidence < 0.7 on retrieved

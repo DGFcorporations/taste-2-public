@@ -1,3 +1,4 @@
+# Seat: pax
 """inject — I2 permutation: few-shot exemplars as primary signal, directives secondary.
 
 The packet carries `exemplars` (winning output texts + why) as the primary signal;

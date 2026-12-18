@@ -1,3 +1,4 @@
+# Seat: pax
 """hone — F2 permutation: critique-revise (generate 1 -> self-critique vs directives -> revise -> score).
 
 Fewer tokens, single lineage. The offline default critiques and revises

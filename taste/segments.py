@@ -1,3 +1,4 @@
+# Seat: pax
 """segments — J2 permutation: dynamic task decomposition.
 
 Proposes 3-5 segments from task_ctx; persisted per task for audit.

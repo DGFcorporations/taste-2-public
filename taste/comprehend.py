@@ -1,3 +1,4 @@
+# Seat: pax
 """comprehend — restatement protocol.
 
 A new layer is never trusted until restated as concrete implications and

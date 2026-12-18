@@ -1,3 +1,4 @@
+# Seat: pax
 """ingest — cold-start pipeline: docs -> candidate layers + restatements.
 Extended with A2 rich docs: extracts examples and counterexamples into variant_meta.
 

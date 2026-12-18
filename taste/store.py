@@ -1,3 +1,4 @@
+# Seat: pax
 """Storage — G2 permutation: LanceDB columnar table with vector column,
 versioned snapshots per cycle, and columnar standards.
 

@@ -1,3 +1,4 @@
+# Seat: pax
 """score — D2 permutation: LLM-judge scorer with rules fallback.
 
 Prompt = candidate + packet directives + exemplars -> judge returns

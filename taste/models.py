@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-2 wire shapes — mirrors contract v1 (taste-bench/contract/models.py)
 with A2 rich doc extension: Standard + examples[] + counterexamples[] in variant_meta.
 

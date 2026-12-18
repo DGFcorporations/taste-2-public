@@ -1,3 +1,4 @@
+# Seat: pax
 """Embedding — C2 permutation: Qwen3-Embedding-0.6B via fastembed (local).
 
 Dimension: 1024.

@@ -1,3 +1,4 @@
+# Seat: pax
 """llm — one small, honest chat-JSON client shared by the judge (D2) and hone (F2).
 
 Provider is chosen by ``TASTE_JUDGE_MODEL``. Keys come from the process env, or

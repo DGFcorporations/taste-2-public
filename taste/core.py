@@ -1,3 +1,4 @@
+# Seat: pax
 """core — the standards engine (taste-2: A2 rich docs, B2 hybrid RRF, H5 confidence math).
 
 State machine:
